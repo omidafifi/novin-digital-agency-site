@@ -214,6 +214,20 @@ h1 .ln:nth-child(3) { animation-delay: .24s; }
 .btn-ink { background: var(--ink); color: var(--saffron); }
 .btn-inkline { border-color: var(--ink); color: var(--ink); }
 .btn-inkline:hover { background: rgba(10, 15, 51, .1); }
+.map-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.map-pill { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 4px 13px; border: 1.5px solid var(--ink); border-radius: 999px; background: rgba(255, 255, 255, .36); color: var(--ink); font-size: .84rem; font-weight: 700; transition: background-color .16s ease, color .16s ease, transform .16s ease; }
+.map-pill:hover { background: var(--ink); color: var(--saffron); transform: translateY(-1px); }
+.map-pill svg { width: 15px; height: 15px; flex: none; }
+.fab-bar { position: fixed; left: max(16px, env(safe-area-inset-left, 0px)); bottom: max(16px, env(safe-area-inset-bottom, 0px)); z-index: 45; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.fab-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 48px; height: 48px; border-radius: 999px; font: 700 .88rem/1 var(--font-body); box-shadow: 0 10px 26px rgba(10, 15, 51, .24); transition: transform .18s ease, box-shadow .18s ease; }
+.fab-btn:hover { transform: translateY(-2px); box-shadow: 0 14px 32px rgba(10, 15, 51, .3); }
+.fab-wa { padding: 0 14px; background: #169C4E; color: #fff; border: 1.5px solid rgba(255, 255, 255, .28); }
+.fab-wa span { display: none; }
+.fab-call { width: 46px; height: 46px; min-width: 46px; background: var(--ink); color: var(--saffron); border: 1.5px solid rgba(255, 255, 255, .24); }
+.fab-btn svg { width: 22px; height: 22px; flex: none; }
+@media (min-width: 640px) { .fab-wa { padding: 0 18px; } .fab-wa span { display: inline; } }
+@media print { .fab-bar { display: none !important; } }
+@media (prefers-reduced-motion: reduce) { .map-pill, .fab-btn { transition: none; } }
 
 /* Footer */
 footer { position: relative; overflow: clip; background: var(--band); color: var(--on-band); padding-block: 56px 0; }
@@ -618,7 +632,15 @@ footer li a:hover { opacity: 1; text-decoration: underline; }
     <div class="c-ways">
       <div><small>شماره‌های تماس</small><div class="phone-list"><a class="val ltr" href="tel:+989217221785">09217221785</a><a class="val ltr" href="tel:+989981496288">09981496288</a><a class="val ltr" href="tel:+989178353943">09178353943</a></div></div>
       <div><small>ایمیل</small><span class="val ltr" id="mailTxt">dreza277@gmail.com</span></div>
-      <div><small>نشانی</small><address class="val">فارس، شیراز، بلوار سلمان فارسی، کوچه ۲ شهیدان جوانمردی [۶ جهانگردی]، خیابان جهانگردی، پارسیان بلوک ۱، واحد ۲۳</address></div>
+      <div>
+        <small>نشانی</small>
+        <address class="val">فارس، شیراز، بلوار سلمان فارسی، کوچه ۲ شهیدان جوانمردی [۶ جهانگردی]، خیابان جهانگردی، پارسیان بلوک ۱، واحد ۲۳</address>
+        <div class="map-links" aria-label="مسیریابی دفتر آژانس نوین در شیراز">
+          <a class="map-pill" href="https://maps.google.com/?q=29.6085,52.5535" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.2-6-10a6 6 0 1 1 12 0c0 4.8-6 10-6 10Z"/><circle cx="12" cy="11" r="2.2"/></svg>گوگل مپ</a>
+          <a class="map-pill" href="https://nshn.ir/?lat=29.6085&lng=52.5535" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.2-6-10a6 6 0 1 1 12 0c0 4.8-6 10-6 10Z"/><circle cx="12" cy="11" r="2.2"/></svg>نشان</a>
+          <a class="map-pill" href="https://balad.ir/location?latitude=29.6085&longitude=52.5535" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.2-6-10a6 6 0 1 1 12 0c0 4.8-6 10-6 10Z"/><circle cx="12" cy="11" r="2.2"/></svg>بلد</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -657,6 +679,16 @@ footer li a:hover { opacity: 1; text-decoration: underline; }
   </div>
 </footer>
 
+</div>
+
+<div class="fab-bar" aria-label="ارتباط سریع">
+  <a class="fab-btn fab-wa" href="https://wa.me/989217221785?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D9%85%D8%B4%D8%A7%D9%88%D8%B1%D9%87%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%D8%A7%D8%B2%20%D8%B3%D8%A7%DB%8C%D8%AA%20%D9%86%D9%88%DB%8C%D9%86%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85." target="_blank" rel="noopener noreferrer" aria-label="گفت‌وگوی سریع در واتساپ">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 20.5l1.6-5.4A8.4 8.4 0 1 1 21 11.5Z"/><path d="M9.5 9.2c.4 2.5 2.3 4.4 4.8 4.8"/></svg>
+    <span>مشاوره واتساپ</span>
+  </a>
+  <a class="fab-btn fab-call" href="tel:+989217221785" aria-label="تماس تلفنی سریع با ۰۹۲۱۷۲۲۱۷۸۵">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2.1Z"/></svg>
+  </a>
 </div>
 
 <script type="application/ld+json">

@@ -133,3 +133,19 @@
 
   applyFilter('all');
 })();
+
+(function () {
+  if (!document.body || document.querySelector('.fab-bar')) return;
+  var bar = document.createElement('div');
+  bar.className = 'fab-bar';
+  bar.setAttribute('aria-label', 'ارتباط سریع');
+  bar.innerHTML =
+    '<a class="fab-btn fab-wa" href="https://wa.me/989217221785?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D9%85%D8%B4%D8%A7%D9%88%D8%B1%D9%87%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%D8%A7%D8%B2%20%D8%B3%D8%A7%DB%8C%D8%AA%20%D9%86%D9%88%DB%8C%D9%86%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85." target="_blank" rel="noopener noreferrer" aria-label="گفت‌وگوی سریع در واتساپ">' +
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 20.5l1.6-5.4A8.4 8.4 0 1 1 21 11.5Z"/><path d="M9.5 9.2c.4 2.5 2.3 4.4 4.8 4.8"/></svg>' +
+      '<span>مشاوره واتساپ</span>' +
+    '</a>' +
+    '<a class="fab-btn fab-call" href="tel:+989217221785" aria-label="تماس تلفنی سریع با ۰۹۲۱۷۲۲۱۷۸۵">' +
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2.1Z"/></svg>' +
+    '</a>';
+  document.body.appendChild(bar);
+})();

@@ -213,8 +213,20 @@ footer { padding-block: 38px; background: var(--band); color: var(--on-band); }
 .enamad img { display: block; width: auto; max-width: 100px; max-height: 100px; border: 0; }
 .enamad small { display: block; font-size: .74rem; line-height: 1.5; color: #4A5180; text-align: center; }
 
+/* Floating quick contact */
+.fab-bar { position: fixed; left: max(16px, env(safe-area-inset-left, 0px)); bottom: max(16px, env(safe-area-inset-bottom, 0px)); z-index: 45; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.fab-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 48px; height: 48px; border-radius: 999px; font: 700 .88rem/1 var(--font-body); box-shadow: 0 10px 26px rgba(10, 15, 51, .24); transition: transform .18s ease, box-shadow .18s ease; }
+.fab-btn:hover { transform: translateY(-2px); box-shadow: 0 14px 32px rgba(10, 15, 51, .3); }
+.fab-wa { padding: 0 14px; background: #169C4E; color: #fff; border: 1.5px solid rgba(255, 255, 255, .28); }
+.fab-wa span { display: none; }
+.fab-call { width: 46px; height: 46px; min-width: 46px; background: var(--ink); color: var(--saffron); border: 1.5px solid rgba(255, 255, 255, .24); }
+.fab-btn svg { width: 22px; height: 22px; flex: none; }
+@media print { .fab-bar { display: none !important; } }
+
 @media (min-width: 640px) {
   .bar-end .btn { display: inline-flex; }
+  .fab-wa { padding: 0 18px; }
+  .fab-wa span { display: inline; }
   .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .steps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -231,5 +243,5 @@ footer { padding-block: 38px; background: var(--band); color: var(--on-band); }
 }
 @media (prefers-reduced-motion: reduce) {
   :root { scroll-behavior: auto; }
-  .btn, .card { transition: none; }
+  .btn, .card, .fab-btn { transition: none; }
 }
