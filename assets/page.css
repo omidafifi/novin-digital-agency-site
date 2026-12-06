@@ -164,6 +164,15 @@ h2 { font: 800 clamp(1.65rem, 3.8vw, 2.55rem)/1.5 var(--font-display); text-wrap
 .tag-new { background: var(--saffron); color: var(--ink); }
 .related-strip { margin-top: 42px; padding-top: 28px; border-top: 1px solid var(--line); max-width: 72ch; }
 .related-strip h2 { font-size: 1.35rem; margin-bottom: 16px; }
+.card-thumb-wrap { margin: -6px -6px 16px; overflow: hidden; border-radius: 18px; border: 1px solid var(--line); background: var(--band); }
+.card-thumb { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; object-fit: cover; transition: transform .35s ease; }
+.card:hover .card-thumb { transform: scale(1.03); }
+.article-cover { margin: 0 0 28px; overflow: hidden; border: 1.5px solid var(--line); border-radius: 24px; background: var(--surface); max-width: 72ch; box-shadow: 0 14px 36px rgba(10,15,51,.08); }
+.article-cover img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; object-fit: cover; }
+.article-cover figcaption { padding: 11px 18px; font-size: .86rem; color: var(--muted); border-top: 1px solid var(--line); }
+.service-showcase { margin: 0 auto; max-width: 980px; overflow: hidden; border: 1.5px solid var(--line); border-radius: 28px; background: var(--surface); box-shadow: 0 20px 50px rgba(10,15,51,.12); }
+.service-showcase img { display: block; width: 100%; height: auto; }
+.service-showcase figcaption { padding: 13px 20px; font-size: .9rem; color: var(--muted); border-top: 1px solid var(--line); text-align: center; }
 .side-box { display: grid; gap: 16px; align-self: start; }
 .toc-card { padding: 20px; border: 1.5px solid var(--line); border-radius: 22px; background: var(--surface); }
 .toc-card h2 { font-size: 1.05rem; margin-bottom: 10px; }
