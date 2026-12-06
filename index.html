@@ -13,7 +13,11 @@
 <meta property="og:title" content="آژانس دیجیتال مارکتینگ نوین | طراحی سایت، سئو و گوگل ادز در شیراز">
 <meta property="og:description" content="طراحی سایت، سئو حرفه‌ای، گوگل ادز، برنامه‌نویسی و ایجاد نرم‌افزار در شیراز. مشاوره رایگان با آژانس دیجیتال مارکتینگ نوین.">
 <meta property="og:url" content="https://novindm.ir/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://novindm.ir/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://novindm.ir/assets/og-image.jpg">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 40'%3E%3Crect width='34' height='40' rx='8' fill='%232437E8'/%3E%3Cpath d='M6 34V18C6 11 11 6 17 6s11 5 11 12v16' fill='none' stroke='%23fff' stroke-width='3.5' stroke-linejoin='round'/%3E%3Ccircle cx='17' cy='22' r='4.5' fill='%23FFB020'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/fonts.css">
 <style>
@@ -180,6 +184,15 @@ h1 .ln:nth-child(3) { animation-delay: .24s; }
 @media (min-width: 720px) { .card { grid-template-columns: 1fr minmax(150px, 24%); gap: 44px; } }
 .card h3 { font: 800 clamp(1.6rem, 3.6vw, 2.5rem)/1.45 var(--font-display); }
 .card p { margin-top: 10px; max-width: 48ch; font-size: 1.06rem; opacity: .92; }
+.card-more { display: inline-flex; align-items: center; gap: 6px; margin-top: 16px; font-weight: 700; text-decoration: underline; text-underline-offset: 5px; }
+.faq-list { display: grid; gap: 12px; margin-top: 32px; max-width: 900px; }
+details.faq { border: 1.5px solid var(--line); border-radius: 22px; background: var(--surface); padding: 16px 22px; }
+details.faq[open] { border-color: var(--lapis); }
+details.faq summary { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 16px; font: 800 1.06rem/1.65 var(--font-display); }
+details.faq summary::-webkit-details-marker { display: none; }
+details.faq summary::after { content: "+"; flex: none; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; background: var(--surface-2); color: var(--brand); font: 800 1.2rem/1 var(--font-body); }
+details.faq[open] summary::after { content: "−"; background: var(--saffron); color: var(--ink); }
+details.faq p { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); color: var(--muted); }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
 .chips li { padding: 2px 14px; border: 1.5px solid currentColor; border-radius: 999px; font-size: .88rem; font-weight: 600; line-height: 1.8; }
 .motif { display: none; aspect-ratio: 3 / 4; width: 100%; max-height: 290px; border-radius: 999px 999px 22px 22px; background: var(--pattern), var(--c-soft); }
@@ -409,6 +422,7 @@ footer li a:hover { opacity: 1; text-decoration: underline; }
     <nav class="nav" id="nav" aria-label="منوی اصلی">
       <a href="#top" aria-current="page">خانه</a>
       <a href="services.html">خدمات ما</a>
+      <a href="blog.html">بلاگ</a>
       <a href="careers.html">استخدام</a>
       <a href="#work">نمونه کار</a>
       <a href="#start">شروع</a>
@@ -464,22 +478,26 @@ footer li a:hover { opacity: 1; text-decoration: underline; }
     <div class="stack">
       <article class="card spot c-saf" style="--i:0">
         <div><h3>طراحی حرفه‌ای سایت</h3><p>فرقی ندارد چه نوع سایتی می‌خواهید. خواسته‌تان را بگویید تا با کمترین هزینه فرایند طراحی را از همین امروز شروع کنیم.</p>
-        <ul class="chips"><li>سایت شرکتی</li><li>معرفی خدمات</li><li>صفحه فرود</li></ul></div>
+        <ul class="chips"><li>سایت شرکتی</li><li>معرفی خدمات</li><li>صفحه فرود</li></ul>
+        <a class="card-more" href="website-design-shiraz.html">طراحی سایت در شیراز ←</a></div>
         <div class="motif scene" aria-hidden="true"><svg class="sc" viewBox="0 0 240 320" fill="none"><rect x="28" y="72" width="184" height="150" rx="16" fill="#FFFFFF" stroke="#0A0F33" stroke-width="4"/><path d="M28 100H212" fill="none" stroke="#0A0F33" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="46" cy="86" r="4" fill="#0A0F33" /><circle cx="60" cy="86" r="4" fill="#0A0F33" /><circle cx="74" cy="86" r="4" fill="#0A0F33" /><path d="M44 206V162a26 26 0 0 1 52 0V206Z" fill="#2437E8"/><circle cx="70" cy="172" r="6" fill="#FFB020" /><rect x="108" y="120" width="84" height="10" rx="5" fill="#0A0F33"/><rect x="108" y="138" width="64" height="7" rx="3.5" fill="#0A0F33" opacity="0.3"/><rect x="108" y="152" width="72" height="7" rx="3.5" fill="#0A0F33" opacity="0.3"/><rect x="108" y="172" width="48" height="18" rx="9" fill="#FFB020" stroke="#0A0F33" stroke-width="3"/><rect x="150" y="196" width="80" height="42" rx="14" fill="#0A0F33"/><circle cx="170" cy="217" r="8" fill="#FFB020" /><circle cx="190" cy="217" r="8" fill="#17C3B2" /><circle cx="210" cy="217" r="8" fill="#FFFFFF" /><rect x="18" y="36" width="66" height="32" rx="16" fill="#0A0F33"/><path d="M38 46l-8 6 8 6M64 46l8 6-8 6M55 44l-5 16" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M168 140V176l10-9 7 16 8-4-7-15 14-1Z" fill="#0A0F33" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M204 44l4 12 12 4-12 4-4 12-4-12-12-4 12-4Z" fill="#FFFFFF" stroke="#0A0F33" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
       </article>
       <article class="card spot c-tur" style="--i:1">
         <div><h3>سئو حرفه‌ای</h3><p>گوگل امروز فقط سایت‌هایی را بالا می‌آورد که از نظر سئو قوی هستند. ساختار، محتوا و سرعت سایت را برای رتبه گرفتن آماده می‌کنیم.</p>
-        <ul class="chips"><li>ساختار سایت</li><li>محتوا</li><li>سرعت</li></ul></div>
+        <ul class="chips"><li>ساختار سایت</li><li>محتوا</li><li>سرعت</li></ul>
+        <a class="card-more" href="seo-shiraz.html">خدمات سئو در شیراز ←</a></div>
         <div class="motif scene" aria-hidden="true"><svg class="sc" viewBox="0 0 240 320" fill="none"><rect x="24" y="44" width="192" height="40" rx="20" fill="#FFFFFF" stroke="#0A0F33" stroke-width="4"/><circle cx="196" cy="63" r="8" fill="none" stroke="#0A0F33" stroke-width="4" /><path d="M202 69l7 7" fill="none" stroke="#0A0F33" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="40" y="60" width="76" height="8" rx="4" fill="#0A0F33" opacity="0.35"/><g opacity="1"><rect x="24" y="100" width="192" height="38" rx="14" fill="#FFFFFF" stroke="#0A0F33" stroke-width="3.5"/><circle cx="196" cy="119" r="13" fill="#FFB020" stroke="#0A0F33" stroke-width="3" /><path d="M192 118 l5-4 v13" fill="none" stroke="#0A0F33" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="40" y="111" width="100" height="8" rx="4" fill="#0A0F33"/><rect x="40" y="125" width="70" height="6" rx="3" fill="#0A0F33" opacity="0.3"/></g><g opacity="0.85"><rect x="24" y="144" width="192" height="38" rx="14" fill="#FFFFFF" stroke="#0A0F33" stroke-width="3.5"/><circle cx="196" cy="163" r="6" fill="#0A0F33" opacity="0.25" /><rect x="40" y="155" width="90" height="8" rx="4" fill="#0A0F33" opacity="0.5"/><rect x="40" y="169" width="60" height="6" rx="3" fill="#0A0F33" opacity="0.2"/></g><g opacity="0.65"><rect x="24" y="188" width="192" height="38" rx="14" fill="#FFFFFF" stroke="#0A0F33" stroke-width="3.5"/><circle cx="196" cy="207" r="6" fill="#0A0F33" opacity="0.25" /><rect x="40" y="199" width="90" height="8" rx="4" fill="#0A0F33" opacity="0.5"/><rect x="40" y="213" width="60" height="6" rx="3" fill="#0A0F33" opacity="0.2"/></g><rect x="28" y="252" width="76" height="26" rx="13" fill="#0A0F33"/><circle cx="44" cy="265" r="6" fill="#FFB020" /><rect x="56" y="261" width="36" height="8" rx="4" fill="#FFFFFF"/><circle cx="150" cy="268" r="34" fill="#FFFFFF" stroke="#0A0F33" stroke-width="6" /><path d="M130 282L142 270l10 7 14-18" fill="none" stroke="#2437E8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M157 258h9v9" fill="none" stroke="#2437E8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M175 293l28 25" fill="none" stroke="#0A0F33" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
       </article>
       <article class="card spot c-lap" style="--i:2">
         <div><h3>افزایش بازدید با گوگل ادز</h3><p>می‌خواهید در مدت کوتاه ورودی سایتتان از گوگل بیشتر شود؟ تبلیغات هدفمند همان راه سریع است.</p>
-        <ul class="chips"><li>تبلیغات هدفمند</li><li>ورودی سریع</li></ul></div>
+        <ul class="chips"><li>تبلیغات هدفمند</li><li>ورودی سریع</li></ul>
+        <a class="card-more" href="google-ads.html">مشاهده خدمات گوگل ادز ←</a></div>
         <div class="motif ph-ads" aria-hidden="true"></div>
       </article>
       <article class="card spot c-ink" style="--i:3">
         <div><h3>پشتیبانی ۲۴ ساعته از سایت</h3><p>سایتتان شبانه‌روز پشتیبانی می‌شود و همیشه به‌روز می‌ماند.</p>
-        <ul class="chips"><li>۲۴ ساعته</li><li>به‌روز ماندن</li></ul></div>
+        <ul class="chips"><li>۲۴ ساعته</li><li>به‌روز ماندن</li></ul>
+        <a class="card-more" href="site-support.html">جزئیات پشتیبانی سایت ←</a></div>
         <div class="motif scene" aria-hidden="true"><svg class="sc" viewBox="0 0 240 320" fill="none"><circle cx="120" cy="148" r="79" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-dasharray="3 17.68" opacity=".55"/><path d="M120 88A60 60 0 0 0 120 208Z" fill="#FFB020"/><path d="M120 88A60 60 0 0 1 120 208Z" fill="#2437E8"/><circle cx="92" cy="148" r="12" fill="#FFFFFF" opacity="0.6" /><circle cx="146" cy="118" r="3" fill="#FFFFFF" /><circle cx="160" cy="146" r="2.5" fill="#FFFFFF" /><circle cx="144" cy="176" r="3" fill="#FFFFFF" /><circle cx="132" cy="138" r="2" fill="#FFFFFF" /><path d="M30 150V138A90 90 0 0 1 210 138V150" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><rect x="16" y="146" width="28" height="58" rx="14" fill="#FFFFFF"/><rect x="196" y="146" width="28" height="58" rx="14" fill="#FFFFFF"/><rect x="24" y="160" width="12" height="30" rx="6" fill="#0A0F33" opacity="0.25"/><rect x="204" y="160" width="12" height="30" rx="6" fill="#0A0F33" opacity="0.25"/><path d="M210 202q0 34-44 36" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="160" cy="238" r="9" fill="#FFB020" stroke="#0A0F33" stroke-width="3" /><rect x="30" y="262" width="92" height="36" rx="18" fill="#FFFFFF"/><path d="M46 296l-8 14 18-11Z" fill="#FFFFFF"/><circle cx="56" cy="280" r="4" fill="#0A0F33" /><circle cx="72" cy="280" r="4" fill="#0A0F33" /><circle cx="88" cy="280" r="4" fill="#0A0F33" /><rect x="126" y="268" width="90" height="32" rx="16" fill="#17C3B2"/><rect x="142" y="280" width="40" height="8" rx="4" fill="#0A0F33"/><rect x="188" y="280" width="16" height="8" rx="4" fill="#0A0F33" opacity="0.4"/></svg></div>
       </article>
       <article class="card spot c-sof" style="--i:4">
@@ -593,6 +611,31 @@ footer li a:hover { opacity: 1; text-decoration: underline; }
   </div>
 </section>
 
+<section class="sec" id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <span class="kicker">پرسش‌های متداول</span>
+    <h2 class="title" id="faq-title">پاسخ به سؤال‌های رایج شما</h2>
+    <div class="faq-list">
+      <details class="faq" open>
+        <summary>هزینه و زمان طراحی سایت در شیراز چقدر است؟</summary>
+        <p>بسته به نوع سایت (معرفی خدمات، شرکتی، فروشگاهی یا لندینگ‌پیج کدنویسی‌شده) معمولاً بین ۷ تا ۲۱ روز کاری آماده می‌شود. پس از یک مشاوره رایگان، برآورد دقیق زمان و هزینه را دریافت می‌کنید.</p>
+      </details>
+      <details class="faq">
+        <summary>آیا خدمات سئو و گوگل ادز را هم‌زمان ارائه می‌دهید؟</summary>
+        <p>بله؛ سئو ورودی پایدار و رایگان از گوگل می‌آورد و گوگل ادز برای جذب سریع مشتری در روزهای اول عالی است. می‌توانیم هر دو را با هم پیش ببریم.</p>
+      </details>
+      <details class="faq">
+        <summary>آیا فقط با کسب‌وکارهای شیراز کار می‌کنید؟</summary>
+        <p>دفتر آژانس نوین در شیراز است و امکان جلسه حضوری در شیراز وجود دارد، اما خدمات طراحی سایت، سئو، گوگل ادز و پشتیبانی به کسب‌وکارهای سراسر ایران ارائه می‌شود.</p>
+      </details>
+      <details class="faq">
+        <summary>بعد از تحویل سایت، پشتیبانی و آموزش هم دارید؟</summary>
+        <p>بله؛ پشتیبانی ۲۴ ساعته فنی، بکاپ‌گیری و راهنمای کار با سایت بخشی از خدمات مستمر آژانس نوین است.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
 <section class="sec sec-tight contact" id="contact" aria-labelledby="contact-title">
   <div class="wrap">
     <h2 id="contact-title">مشاوره رایگان برای کسب‌وکار شما</h2>
@@ -649,10 +692,12 @@ footer li a:hover { opacity: 1; text-decoration: underline; }
       <div>
         <h3>لینک‌های ما</h3>
         <ul>
-          <li><a href="#about">درباره ما</a></li>
-          <li><a href="#contact">پشتیبانی</a></li>
-          <li>سیاست حفظ حریم خصوصی</li>
-          <li>شرایط و ضوابط</li>
+          <li><a href="website-design-shiraz.html">طراحی سایت در شیراز</a></li>
+          <li><a href="seo-shiraz.html">سئو در شیراز</a></li>
+          <li><a href="google-ads.html">تبلیغات گوگل ادز</a></li>
+          <li><a href="site-support.html">پشتیبانی سایت</a></li>
+          <li><a href="blog.html">بلاگ و مقالات</a></li>
+          <li><a href="employees.html">اعضای تیم</a></li>
         </ul>
       </div>
       <div><h3>آدرس و شماره تماس</h3><p class="phone-list"><a class="ltr" href="tel:+989217221785">09217221785</a><a class="ltr" href="tel:+989981496288">09981496288</a><a class="ltr" href="tel:+989178353943">09178353943</a></p><p><a class="ltr" href="mailto:dreza277@gmail.com">dreza277@gmail.com</a></p><p>فارس، شیراز، بلوار سلمان فارسی، کوچه ۲ شهیدان جوانمردی [۶ جهانگردی]، خیابان جهانگردی، پارسیان بلوک ۱، واحد ۲۳</p></div>
@@ -679,14 +724,70 @@ footer li a:hover { opacity: 1; text-decoration: underline; }
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "آژانس دیجیتال مارکتینگ نوین",
-  "url": "https://novindm.ir/",
-  "description": "طراحی سایت، سئو، گوگل ادز، برنامه‌نویسی و ایجاد نرم‌افزار",
-  "telephone": "+989217221785",
-  "email": "dreza277@gmail.com",
-  "founder": { "@type": "Person", "name": "رضا محمدیان‌فرد" },
-  "address": { "@type": "PostalAddress", "streetAddress": "بلوار سلمان فارسی، کوچه ۲ شهیدان جوانمردی [۶ جهانگردی]، خیابان جهانگردی، پارسیان بلوک ۱، واحد ۲۳", "addressLocality": "شیراز", "addressRegion": "فارس", "addressCountry": "IR" }
+  "@graph": [
+    {
+      "@type": ["LocalBusiness", "ProfessionalService"],
+      "name": "آژانس دیجیتال مارکتینگ نوین",
+      "url": "https://novindm.ir/",
+      "image": "https://novindm.ir/assets/og-image.jpg",
+      "description": "طراحی سایت، سئو، گوگل ادز، برنامه‌نویسی و ایجاد نرم‌افزار در شیراز",
+      "telephone": "+989217221785",
+      "email": "dreza277@gmail.com",
+      "priceRange": "$$",
+      "areaServed": ["شیراز", "فارس", "ایران"],
+      "founder": { "@type": "Person", "name": "رضا محمدیان‌فرد" },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "بلوار سلمان فارسی، کوچه ۲ شهیدان جوانمردی [۶ جهانگردی]، خیابان جهانگردی، پارسیان بلوک ۱، واحد ۲۳",
+        "addressLocality": "شیراز",
+        "addressRegion": "فارس",
+        "addressCountry": "IR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 29.6085,
+        "longitude": 52.5535
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      ],
+      "contactPoint": [
+        { "@type": "ContactPoint", "telephone": "+989217221785", "contactType": "customer service", "areaServed": "IR", "availableLanguage": ["fa", "en"] },
+        { "@type": "ContactPoint", "telephone": "+989981496288", "contactType": "sales", "areaServed": "IR" },
+        { "@type": "ContactPoint", "telephone": "+989178353943", "contactType": "technical support", "areaServed": "IR" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "هزینه و زمان طراحی سایت در شیراز چقدر است؟",
+          "acceptedAnswer": { "@type": "Answer", "text": "بسته به نوع سایت (معرفی خدمات، شرکتی، فروشگاهی یا لندینگ‌پیج کدنویسی‌شده) معمولاً بین ۷ تا ۲۱ روز کاری آماده می‌شود. پس از یک مشاوره رایگان، برآورد دقیق زمان و هزینه را دریافت می‌کنید." }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا خدمات سئو و گوگل ادز را هم‌زمان ارائه می‌دهید؟",
+          "acceptedAnswer": { "@type": "Answer", "text": "بله؛ سئو ورودی پایدار و رایگان از گوگل می‌آورد و گوگل ادز برای جذب سریع مشتری در روزهای اول عالی است." }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا فقط با کسب‌وکارهای شیراز کار می‌کنید؟",
+          "acceptedAnswer": { "@type": "Answer", "text": "دفتر آژانس نوین در شیراز است و امکان جلسه حضوری در شیراز وجود دارد، اما خدمات طراحی سایت، سئو، گوگل ادز و پشتیبانی به کسب‌وکارهای سراسر ایران ارائه می‌شود." }
+        },
+        {
+          "@type": "Question",
+          "name": "بعد از تحویل سایت، پشتیبانی و آموزش هم دارید؟",
+          "acceptedAnswer": { "@type": "Answer", "text": "بله؛ پشتیبانی ۲۴ ساعته فنی، بکاپ‌گیری و راهنمای کار با سایت بخشی از خدمات مستمر آژانس نوین است." }
+        }
+      ]
+    }
+  ]
 }
 </script>
 <script>

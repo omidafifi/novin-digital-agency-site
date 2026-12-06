@@ -53,3 +53,4 @@ jobs:
             .well-known/**
             cgi-bin/**
             wp-backup/**
+            drafifi-pictograms/**

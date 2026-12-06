@@ -29,21 +29,32 @@ ErrorDocument 404 /404.html
   RewriteRule ^آدرس-دفتر-فیزیکی-آژانس-دیجیتال-مارکتی/?$ https://novindm.ir/#contact [R=301,L,NE]
   RewriteRule ^(رضا-محمدیان-فرد|reza-mohammadian-fard)/?$ https://novindm.ir/employees.html [R=301,L]
 
-  # Digital marketing, SEO & Google Ads articles -> services.html
+  # Digital marketing, SEO & Google Ads articles -> restored HTML pages
   RewriteRule ^دیجیتال-مارکتینگ-بازاریابی-دیجیتال/?$ https://novindm.ir/services.html [R=301,L]
-  RewriteRule ^مزایای-استفاده-از-گوگل-ادز-برای-تبلیغ-س/?$ https://novindm.ir/services.html#methods [R=301,L,NE]
-  RewriteRule ^اهمیت-تولید-محتوای-سئو-شده-برای-بهبود-ج/?$ https://novindm.ir/services.html#methods [R=301,L,NE]
-  RewriteRule ^(how-to-use-google-ads|increase-site-visits|seo-for-e-commerce-websites|content-production)/?$ https://novindm.ir/services.html [R=301,L]
+  RewriteRule ^مزایای-استفاده-از-گوگل-ادز-برای-تبلیغ-س/?$ https://novindm.ir/google-ads.html [R=301,L]
+  RewriteRule ^اهمیت-تولید-محتوای-سئو-شده-برای-بهبود-ج/?$ https://novindm.ir/blog/content-production.html [R=301,L]
+  RewriteRule ^how-to-use-google-ads/?$ https://novindm.ir/blog/how-to-use-google-ads.html [R=301,L]
+  RewriteRule ^increase-site-visits/?$ https://novindm.ir/blog/increase-site-visits.html [R=301,L]
+  RewriteRule ^seo-for-e-commerce-websites/?$ https://novindm.ir/blog/seo-for-e-commerce-websites.html [R=301,L]
+  RewriteRule ^content-production/?$ https://novindm.ir/blog/content-production.html [R=301,L]
 
-  # Web design & support articles -> landing services section
-  RewriteRule ^پشتیبانی-سایت-چیست-و-چرا-اهمیت-دارد؟/?$ https://novindm.ir/#services [R=301,L,NE]
-  RewriteRule ^(website-design|wordpress-or-full-coding|low-cost-website-design|wordpress|joomla)/?$ https://novindm.ir/#services [R=301,L,NE]
+  # Web design & support articles -> restored HTML pages & Shiraz service pages
+  RewriteRule ^پشتیبانی-سایت-چیست-و-چرا-اهمیت-دارد؟/?$ https://novindm.ir/site-support.html [R=301,L]
+  RewriteRule ^website-design/?$ https://novindm.ir/blog/website-design.html [R=301,L]
+  RewriteRule ^wordpress-or-full-coding/?$ https://novindm.ir/blog/wordpress-or-full-coding.html [R=301,L]
+  RewriteRule ^low-cost-website-design/?$ https://novindm.ir/blog/low-cost-website-design.html [R=301,L]
+  RewriteRule ^(wordpress|joomla)/?$ https://novindm.ir/website-design-shiraz.html [R=301,L]
 
-  # Careers & hiring articles -> careers.html
-  RewriteRule ^(hiring-a-website-supporter|website-job-market)/?$ https://novindm.ir/careers.html [R=301,L]
+  # Careers & hiring articles -> restored HTML & careers page
+  RewriteRule ^hiring-a-website-supporter/?$ https://novindm.ir/blog/hiring-a-website-supporter.html [R=301,L]
+  RewriteRule ^website-job-market/?$ https://novindm.ir/careers.html [R=301,L]
 
-  # Legacy WordPress service categories -> services.html
-  RewriteRule ^category/(طراحی-سایت|گوگل-ادز|سئو|پشتیبانی-سایت|تولید-محتوا)/?$ https://novindm.ir/services.html [R=301,L]
+  # Legacy WordPress service categories -> dedicated service pages
+  RewriteRule ^category/طراحی-سایت/?$ https://novindm.ir/website-design-shiraz.html [R=301,L]
+  RewriteRule ^category/گوگل-ادز/?$ https://novindm.ir/google-ads.html [R=301,L]
+  RewriteRule ^category/سئو/?$ https://novindm.ir/seo-shiraz.html [R=301,L]
+  RewriteRule ^category/پشتیبانی-سایت/?$ https://novindm.ir/site-support.html [R=301,L]
+  RewriteRule ^category/تولید-محتوا/?$ https://novindm.ir/blog/content-production.html [R=301,L]
 </IfModule>
 
 <IfModule mod_deflate.c>
