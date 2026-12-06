@@ -98,3 +98,38 @@
   if (reduceMotion) draw(0);
   else requestAnimationFrame(frame);
 })();
+
+(function () {
+  var bar = document.getElementById('blogFilters');
+  var grid = document.getElementById('blogGrid');
+  var countEl = document.getElementById('blogCount');
+  if (!bar || !grid) return;
+
+  var buttons = Array.prototype.slice.call(bar.querySelectorAll('.filter-btn'));
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('[data-cat]'));
+
+  function toFa(num) {
+    return String(num).replace(/\d/g, function (d) { return '۰۱۲۳۴۵۶۷۸۹'[Number(d)]; });
+  }
+
+  function applyFilter(cat) {
+    var visible = 0;
+    cards.forEach(function (card) {
+      var show = cat === 'all' || card.getAttribute('data-cat') === cat;
+      card.hidden = !show;
+      if (show) visible++;
+    });
+    buttons.forEach(function (btn) {
+      btn.setAttribute('aria-pressed', btn.getAttribute('data-filter') === cat ? 'true' : 'false');
+    });
+    if (countEl) countEl.textContent = toFa(visible) + ' مقاله';
+  }
+
+  buttons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      applyFilter(btn.getAttribute('data-filter'));
+    });
+  });
+
+  applyFilter('all');
+})();

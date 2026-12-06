@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2437E8">
+  <title>راهنمای دریافت اینماد و رفع خطای عدم نمایش لوگو در سایت — نوین</title>
+  <meta name="description" content="آموزش کامل مراحل گرفتن اینماد (نماد اعتماد الکترونیکی) برای سایت‌های خدماتی و فروشگاهی + راه‌حل قطعی خطای نمایش ندادن لوگوی اینماد و مشکل rel=noopener.">
+  <link rel="canonical" href="https://novindm.ir/blog/enamad-guide.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:site_name" content="آژانس دیجیتال مارکتینگ نوین">
+  <meta property="og:title" content="راهنمای دریافت اینماد و رفع خطای عدم نمایش لوگو در سایت">
+  <meta property="og:description" content="مراحل ثبت‌نام اینماد، مدارک مورد نیاز و نکات فنی مهم برای نمایش بی‌نقص لوگوی اینماد در فوتر سایت.">
+  <meta property="og:url" content="https://novindm.ir/blog/enamad-guide.html">
+  <meta property="og:image" content="https://novindm.ir/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://novindm.ir/assets/og-image.jpg">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 40'%3E%3Crect width='34' height='40' rx='8' fill='%232437E8'/%3E%3Cpath d='M6 34V18C6 11 11 6 17 6s11 5 11 12v16' fill='none' stroke='%23fff' stroke-width='3.5' stroke-linejoin='round'/%3E%3Ccircle cx='17' cy='22' r='4.5' fill='%23FFB020'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../assets/fonts.css">
+  <link rel="stylesheet" href="../assets/page.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html" aria-label="آژانس دیجیتال مارکتینگ نوین، صفحه اصلی">
+      <svg width="34" height="40" viewBox="0 0 34 40" aria-hidden="true"><path d="M4 38V18C4 9 10 3 17 3s13 6 13 15v20" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><circle cx="17" cy="23" r="5" fill="#FFB020"/></svg>
+      <span class="brand-text"><small>آژانس دیجیتال مارکتینگ</small><b>نوین</b></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="منوی اصلی">
+      <a href="../index.html">خانه</a>
+      <a href="../services.html">خدمات ما</a>
+      <a href="../blog.html" aria-current="page">بلاگ</a>
+      <a href="../careers.html">استخدام</a>
+      <a href="../employees.html">کارمندان</a>
+    </nav>
+    <div class="bar-end">
+      <a class="btn btn-saf btn-sm" href="../index.html#contact">مشاوره رایگان</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="باز کردن منو" aria-expanded="false" aria-controls="nav">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <canvas class="hero-field" id="field" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <nav class="crumbs" aria-label="مسیر صفحه"><a href="../index.html">خانه</a><span aria-hidden="true">/</span><a href="../blog.html">بلاگ</a><span aria-hidden="true">/</span><span>راهنمای دریافت اینماد</span></nav>
+      <span class="eyebrow">اینماد و اعتمادسازی</span>
+      <h1 id="hero-title">راهنمای کامل <span>دریافت اینماد</span> و رفع خطای نمایش لوگو</h1>
+      <div class="meta-line"><span>نویسنده: امید رضا عفیفی</span><span>به‌روزرسانی: آذر ۱۴۰۵</span><span>زمان مطالعه: ۶ دقیقه</span></div>
+    </div>
+  </section>
+
+  <div class="wrap article-layout">
+    <article class="article-body">
+      <section id="intro">
+        <p class="lead-p">نماد اعتماد الکترونیکی (اینماد) علاوه بر اینکه پیش‌نیاز اصلی دریافت درگاه پرداخت بانکی برای فروشگاه‌های اینترنتی است، برای سایت‌های خدماتی و شرکتی هم یک نشانه معتبر از هویت واقعی کسب‌وکار نزد مشتریان به حساب می‌آید.</p>
+        <p>در این راهنما مراحل ثبت‌نام در سامانه اینماد را مرور می‌کنیم و به‌طور ویژه به خطاهای فنی رایجی می‌پردازیم که باعث می‌شوند لوگوی اینماد بعد از دریافت، در سایت نمایش داده نشود.</p>
+      </section>
+
+      <section id="prereq">
+        <h2>پیش‌نیازهای دریافت اینماد پیش از ثبت‌نام</h2>
+        <ul class="article-list">
+          <li><strong>مالکیت دامنه و اطلاعات تماس شفاف:</strong> صفحه «تماس با ما» و «درباره ما» با نشانی دقیق، شماره تلفن و ایمیل معتبر در سایت قرار داشته باشد.</li>
+          <li><strong>تطابق کد پستی و شماره تلفن ثابت:</strong> احراز نشانی پستی و شماره تلفن ثابت به نام متقاضی (حقیقی یا حقوقی) در پنل اینماد انجام می‌شود.</li>
+          <li><strong>کد رهگیری مالیاتی:</strong> تشکیل پرونده مالیاتی (درگاه ملی خدمات الکترونیک سازمان امور مالیاتی) برای تکمیل مراحل صدور نماد الزامی است.</li>
+          <li><strong>شفافیت خدمات یا محصولات:</strong> شرح روشن خدمات، شرایط همکاری و در صورت فروش آنلاین، قیمت و فرآیند سفارش در صفحات سایت مشخص باشد.</li>
+        </ul>
+      </section>
+
+      <section id="types">
+        <h2>تفاوت انواع نماد اعتماد الکترونیکی</h2>
+        <div class="table-wrap">
+          <table class="cmp-table">
+            <thead>
+              <tr>
+                <th>نوع نماد</th>
+                <th>مناسب چه سایت‌هایی؟</th>
+                <th>نکات مهم</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>اینماد بدون ستاره (خاکستری)</strong></td>
+                <td>سایت‌های معرفی خدمات و کسب‌وکارهای بدون فروش مستقیم سبد خرید</td>
+                <td>نشان‌دهنده احراز هویت و نشانی رسمی مالک سایت است.</td>
+              </tr>
+              <tr>
+                <td><strong>اینماد ستاره‌دار (۱ تا ۵ ستاره)</strong></td>
+                <td>فروشگاه‌های اینترنتی و سایت‌های دارای پرداخت آنلاین و امتیاز عملکردی</td>
+                <td>بر اساس شاخص‌های عملکردی، رضایت مشتریان و سابقه فعالیت رتبه‌بندی می‌شود.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="troubleshooting">
+        <h2>۴ دلیل فنی که باعث عدم نمایش لوگوی اینماد در سایت می‌شوند</h2>
+        <p>خیلی از صاحبان سایت پس از گرفتن کد اینماد، آن را در فوتر قرار می‌دهند اما عکس لوگو نمایش داده نمی‌شود یا کلیک روی آن کار نمی‌کند. چهار دلیل اصلی و راه‌حل قطعی آن‌ها:</p>
+        <ul class="article-list">
+          <li><strong>وجود عبارت <code>rel="noopener noreferrer"</code> در لینک اینماد:</strong> سامانه اینماد صریحاً هشدار می‌دهد که اضافه کردن <code>rel="noopener"</code> یا <code>noreferrer</code> (که برخی ویرایشگرها و افزونه‌های وردپرس به‌صورت خودکار اضافه می‌کنند) باعث عدم ارسال <code>Referer</code> و نمایش ندادن لوگو می‌شود. کد را <strong>دقیقاً بدون تغییر</strong> از پنل اینماد کپی و جای‌گذاری کنید.</li>
+          <li><strong>تست روی سیستم لوکال یا دامنه تستی:</strong> سرور <code>trustseal.enamad.ir</code> دامنه مبدا را بررسی می‌کند و عکس لوگو را فقط زمانی برمی‌گرداند که سایت روی دامنه اصلی ثبت‌شده باز شود.</li>
+          <li><strong>روشن بودن فیلترشکن (VPN):</strong> هنگام تست نمایش لوگو، VPN را خاموش کنید؛ سرورهای اینماد معمولاً دسترسی از آی‌پی‌های خارج از ایران را محدود می‌کنند.</li>
+          <li><strong>پس‌زمینه تیره فوتر و کش هاست:</strong> لوگوی اینماد پس‌زمینه شفاف با نوشته سرمه‌ای دارد؛ اگر فوتر سایت تیره است آن را داخل یک کادر سفید تمیز قرار دهید و بعد از تغییر کد، کش LiteSpeed یا مرورگر را خالی کنید.</li>
+        </ul>
+        <div class="note-box">
+          <strong>بهترین محل قرارگیری کد اینماد کجاست؟</strong>
+          <p>کد خام اینماد باید حتماً در <strong>فوتر صفحه اصلی</strong> سایت قرار بگیرد تا هم در تمام مرورگرها قابل رؤیت باشد و هم ربات بررسی خودکار سامانه اینماد آن را شناسایی کند.</p>
+        </div>
+      </section>
+
+      <section id="faq">
+        <h2>پرسش‌های متداول درباره اینماد</h2>
+        <div class="faq-list" style="margin-top:16px">
+          <details class="faq" open>
+            <summary>آیا روی سایت‌های HTML خالص (غیر وردپرسی) هم می‌توان اینماد گرفت؟</summary>
+            <p>بله؛ هیچ محدودیتی از نظر نوع فناوری سایت وجود ندارد و حتی قرار دادن کد خام اینماد در فوتر سایت‌های HTML بسیار راحت‌تر و بدون تداخل افزونه‌های امنیتی است.</p>
+          </details>
+          <details class="faq">
+            <summary>اگر سایتمان را از وردپرس به HTML منتقل کنیم، اینماد باطل می‌شود؟</summary>
+            <p>خیر؛ تا زمانی که دامنه تغییری نکرده و کد دقیق اینماد در صفحه اصلی سایت جدید قرار داده شود، اعتبار نماد بدون هیچ وقفه‌ای ادامه پیدا می‌کند.</p>
+          </details>
+          <details class="faq">
+            <summary>آیا آژانس نوین کارهای فنی اتصال اینماد را انجام می‌دهد؟</summary>
+            <p>بله؛ قرار دادن استاندارد کد، رفع خطاهای نمایش و آماده‌سازی صفحات لازم برای تأیید اینماد بخشی از خدمات <a href="../website-design-shiraz.html" style="color:var(--brand);text-decoration:underline;font-weight:700">طراحی سایت</a> و <a href="../site-support.html" style="color:var(--brand);text-decoration:underline;font-weight:700">پشتیبانی فنی</a> ماست.</p>
+          </details>
+        </div>
+      </section>
+
+      <div class="author-box">
+        <img class="author-avatar" src="../assets/omid-reza-afifi.jpg" alt="امید رضا عفیفی، متخصص طراحی وب‌سایت در آژانس نوین" width="72" height="72" loading="lazy">
+        <div class="author-info">
+          <small>نویسنده مقاله</small>
+          <strong>امید رضا عفیفی</strong>
+          <p>متخصص طراحی وب‌سایت در آژانس دیجیتال مارکتینگ نوین (کارشناسی حقوق و کامپیوتر). <a href="../employees.html" style="color:var(--brand);font-weight:700;text-decoration:underline">آشنایی با اعضای تیم ←</a></p>
+        </div>
+      </div>
+
+      <section class="related-strip" aria-labelledby="rel-title">
+        <h2 id="rel-title">مطالب مرتبط</h2>
+        <div class="grid-2">
+          <a class="card" href="website-design-cost-shiraz.html"><span class="tag tag-new">راهنمای جامع</span><h3>هزینه طراحی سایت در شیراز چقدر است؟</h3><p>بررسی کامل عوامل قیمت و مقایسه انواع سایت.</p></a>
+          <a class="card" href="hiring-a-website-supporter.html"><span class="tag">پشتیبانی سایت</span><h3>نکات انتخاب پشتیبان سایت حرفه‌ای</h3><p>چطور از امنیت و سلامت فنی سایت مطمئن شویم.</p></a>
+        </div>
+      </section>
+    </article>
+
+    <aside class="side-box">
+      <nav class="toc-card" aria-label="فهرست مقاله">
+        <h2>در این راهنما</h2>
+        <a href="#intro">چرا اینماد مهم است؟</a>
+        <a href="#prereq">پیش‌نیازهای ثبت‌نام</a>
+        <a href="#types">تفاوت انواع اینماد</a>
+        <a href="#troubleshooting">رفع خطای عدم نمایش لوگو</a>
+        <a href="#faq">پرسش‌های متداول</a>
+      </nav>
+      <div class="cta-card">
+        <h3>مشکل در نمایش اینماد دارید؟</h3>
+        <p>تیم فنی نوین کد و تنظیمات سایت شما را بررسی و برطرف می‌کند.</p>
+        <a class="btn btn-saf" href="../site-support.html">درخواست پشتیبانی فنی</a>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <p>آژانس دیجیتال مارکتینگ نوین · فارس، شیراز، بلوار سلمان فارسی، کوچه ۲ شهیدان جوانمردی [۶ جهانگردی]، خیابان جهانگردی، پارسیان بلوک ۱، واحد ۲۳</p>
+      <div class="enamad" id="enamad">
+        <a referrerpolicy='origin' target='_blank' href='https://trustseal.enamad.ir/?id=6542567&Code=F8GBi4dHnvJA5oJhF9Ywx969zLcEnpon'><img referrerpolicy='origin' src='https://trustseal.enamad.ir/logo.aspx?id=6542567&Code=F8GBi4dHnvJA5oJhF9Ywx969zLcEnpon' alt='' style='cursor:pointer' code='F8GBi4dHnvJA5oJhF9Ywx969zLcEnpon'></a>
+        <small>نماد اعتماد الکترونیکی</small>
+      </div>
+    </div>
+    <nav class="foot-links" aria-label="پیوندهای پایین صفحه">
+      <a href="../index.html">خانه</a>
+      <a href="../website-design-shiraz.html">طراحی سایت در شیراز</a>
+      <a href="../site-support.html">پشتیبانی سایت</a>
+      <a href="../blog.html">بلاگ</a>
+    </nav>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "mainEntityOfPage": "https://novindm.ir/blog/enamad-guide.html",
+      "headline": "راهنمای کامل دریافت اینماد و رفع خطاهای رایج نمایش لوگو در سایت",
+      "image": "https://novindm.ir/assets/og-image.jpg",
+      "datePublished": "2026-12-06",
+      "dateModified": "2026-12-06",
+      "inLanguage": "fa",
+      "author": { "@type": "Person", "name": "امید رضا عفیفی", "url": "https://novindm.ir/employees.html" },
+      "publisher": { "@type": "Organization", "name": "آژانس دیجیتال مارکتینگ نوین", "url": "https://novindm.ir/" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "خانه", "item": "https://novindm.ir/" },
+        { "@type": "ListItem", "position": 2, "name": "بلاگ", "item": "https://novindm.ir/blog.html" },
+        { "@type": "ListItem", "position": 3, "name": "راهنمای دریافت اینماد", "item": "https://novindm.ir/blog/enamad-guide.html" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "آیا روی سایت‌های HTML خالص هم می‌توان اینماد گرفت؟", "acceptedAnswer": { "@type": "Answer", "text": "بله؛ هیچ محدودیتی از نظر فناوری سایت وجود ندارد و قرار دادن کد خام اینماد در فوتر سایت‌های HTML بسیار ساده و بدون تداخل افزونه‌هاست." } },
+        { "@type": "Question", "name": "اگر سایتمان را از وردپرس به HTML منتقل کنیم اینماد باطل می‌شود؟", "acceptedAnswer": { "@type": "Answer", "text": "خیر؛ تا زمانی که دامنه ثابت است و کد دقیق اینماد در صفحه اصلی سایت جدید قرار بگیرد، اعتبار نماد بدون وقفه ادامه می‌یابد." } },
+        { "@type": "Question", "name": "چرا لوگوی اینماد در سایت نمایش داده نمی‌شود؟", "acceptedAnswer": { "@type": "Answer", "text": "وجود rel=noopener noreferrer روی لینک، تست روی localhost، روشن بودن VPN یا کش سرور رایج‌ترین دلایل عدم نمایش لوگوی اینماد هستند." } }
+      ]
+    }
+  ]
+}
+</script>
+<script src="../assets/site.js"></script>
+</body>
+</html>
